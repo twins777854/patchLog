@@ -2,6 +2,20 @@
   "patches": [
     {
       "ver": "最新アップデート",
+      "date": "2026-12-14",
+      "source": "https://fpsjp.net/archives/593270",
+      "source_name": "fpsjp",
+      "lines": [
+        {
+          "target": "クリプト",
+          "type": "nerf",
+          "magnitude": 2,
+          "text": "アルティメット「EMP」によるシールドへの最大ダメージが50に減少。"
+        }
+      ]
+    },
+    {
+      "ver": "最新アップデート",
       "date": "2026-12-13",
       "source": "https://fpsjp.net/archives/593270",
       "source_name": "fpsjp",
@@ -644,6 +658,22 @@
     }
   ],
   "events": [
+    {
+      "name": "ウィンターエクスプレス",
+      "kind": "期間限定イベント",
+      "start": "2026-12-08",
+      "end": "",
+      "desc": "3部隊で列車を奪い合うホリデーシーズン恒例の期間限定モード。復刻開催に合わせてリスポーン時の無敵状態に関するバグ修正などが適用された。",
+      "source": "https://fpsjp.net/archives/593270"
+    },
+    {
+      "name": "ウィンターエクスプレス イベント",
+      "kind": "期間限定イベント",
+      "start": "2026-12-08",
+      "end": "2027-01-05",
+      "desc": "ワールズエッジを舞台に、3部隊で列車を奪い合う期間限定モードが復刻。勝利のために列車を制圧するか敵部隊の全滅を目指して戦う。",
+      "source": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/winter-express-event"
+    },
     {
       "name": "ウィンターエクスプレス",
       "kind": "期間限定イベント",
